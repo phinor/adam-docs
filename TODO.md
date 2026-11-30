@@ -304,12 +304,12 @@ Issue 95 added the *School Profiles* section without pictures, and left one old 
    working copy, uncommitted, on 2026-11-30. Keep the same frame: the heading, the advice and the
    date field with **Next**.
 
-**The screenshot site's data does not suit 1 and 2 yet.** Its **startgrade** and **endgrade** site
-settings are -3 and 22, so the **Grades** tick-boxes run from “Grade 0000” to “Grade 22”. The
-randomiser also made three extra profiles (Riverside College #1 with Grade 15 to Grade 19,
-Summerton Technical Institute #2 with Grade 20 to Grade 22, and Summerton Technical Institute #3
-with Grade 0000 to Grade 7). Ask the user before changing the grade range or the profiles: other
-captures on the site may depend on them.
+**The screenshot site's profiles do not suit 1 and 2 yet.** Its grade range (**startgrade** and
+**endgrade**) was set to 0 and 12 on 2026-11-30, but the randomiser's three extra profiles remain:
+Riverside College #1 with Grade 15 to Grade 19, Summerton Technical Institute #2 with Grade 20 to
+Grade 22, and Summerton Technical Institute #3 with Grade 0000 to Grade 7. The first two hold
+grades the school no longer has. Delete all three through the School Profiles page, with the
+user's agreement, and add one profile for Grade 8 to Grade 12 before capturing.
 
 ## Pictures made out of date by the text corrections of 2026-11-18
 
