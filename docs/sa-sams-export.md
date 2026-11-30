@@ -54,6 +54,8 @@ The page lists every profile with its grades. The default profile is listed firs
 5.  Every other field has a **Same as default** tick-box. While it is ticked, the field shows the School Information value and cannot be edited, and the profile follows the School Information page when that value changes. Untick it to give the field a value for this profile only. Tick it again to go back to the School Information value.
 6.  Click **Save profile** on the bar at the bottom of the screen.
 
+![](assets/screenshots/sa-sams-export/sa-sams-export-09.png)
+
 ADAM refuses to save a profile without a name, with a name another profile already has, or with no grades. If every grade now belongs to an extra profile, ADAM warns that the default school has no grades and will not be offered for export.
 
 ### Editing a profile

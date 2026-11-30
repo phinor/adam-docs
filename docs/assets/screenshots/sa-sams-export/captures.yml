@@ -18,3 +18,24 @@
     Grades to Include options, which ADAM no longer has. The Principal error
     is the screenshot site's own data (the chosen principal's post level is
     not Principal).
+- image: sa-sams-export-09.png
+  captured: 2026-11-30
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot)
+  as: staff
+  path: >
+    Administration → Site Administration → Edit school profiles → Add a profile
+    (the New School Profile form, nothing filled in)
+  frame:
+    mode: span
+    selectors: >
+      from the h1 "New School Profile" down to the "School name" row with its
+      Same as default tick-box; the viewport was then made 745px high so that
+      the sticky Save profile bar sits below that row instead of over it
+    padding: 8
+  setup: >
+    Site Settings startgrade and endgrade changed from -3 and 22 to 0 and 12,
+    and the seeded profiles Riverside College #1 (grades 15-19) and
+    Summerton Technical Institute #2 (grades 20-22) deleted, all at the
+    user's request. Summerton Technical Institute #3 still holds grades -3
+    to 7, so the form offers Grade 8 to Grade 12.
+  revert: none (the user asked for these changes to stay)

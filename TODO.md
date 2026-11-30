@@ -289,27 +289,24 @@ Emailing a set from the screenshot site queues real mail batches, so ask the use
 
 ## SA-SAMS Export — school profiles (`docs/sa-sams-export.md`)
 
-Issue 95 added the *School Profiles* section without pictures, and left one old picture in place.
+Issue 95 added the *School Profiles* section with one picture of the form, and left one old picture
+in place.
 
 1. `sa-sams-export-08.png`: the **School Profiles** page (**Administration → Site Administration →
    Edit school profiles**), framed from the **Add a profile** link to the bottom of the table. Place
    it in *School Profiles*, after the paragraph that starts “The page lists every profile”. The data
    should show the default profile and one extra profile, such as a high school with Grade 8 to
    Grade 12.
-2. `sa-sams-export-09.png`: the top of the **New School Profile** form, from **Name** and
-   **Grades** down to the first few rows of the **School Info** tab, so that **Principal** and one
-   **Same as default** tick-box show. Place it in *Adding a profile*, after the numbered steps.
-3. `sa-sams-export-04.png`: the first page of the export. Recapture it when the change that puts
+2. `sa-sams-export-04.png`: the first page of the export. Recapture it when the change that puts
    the school-profiles advice above the date field is released. That change is in the ADAM
    working copy, uncommitted, on 2026-11-30. Keep the same frame: the heading, the advice and the
    date field with **Next**.
 
-**The screenshot site's profiles do not suit 1 and 2 yet.** Its grade range (**startgrade** and
-**endgrade**) was set to 0 and 12 on 2026-11-30, but the randomiser's three extra profiles remain:
-Riverside College #1 with Grade 15 to Grade 19, Summerton Technical Institute #2 with Grade 20 to
-Grade 22, and Summerton Technical Institute #3 with Grade 0000 to Grade 7. The first two hold
-grades the school no longer has. Delete all three through the School Profiles page, with the
-user's agreement, and add one profile for Grade 8 to Grade 12 before capturing.
+**The screenshot site's data does not suit 1 yet.** Its grade range is 0 to 12 since 2026-11-30,
+and the two seeded profiles with only out-of-range grades are deleted. The third,
+Summerton Technical Institute #3, still holds Grade 0000, Grade 000 and Grade 00 (grades -3 to -1)
+as well as Grade 0 to Grade 7, so the table shows those names. Ask the user whether to delete it or
+give it Grade 0 to Grade 7 only, then add the high-school profile and capture.
 
 ## Pictures made out of date by the text corrections of 2026-11-18
 
